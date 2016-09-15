@@ -3,10 +3,7 @@
 ####**__&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;FOR YOUR HEALTH__**
 </a>
 
-–––
-
 # WIKI TODO
-
 ## Soda CLI Installer
 
 ### Documentation to write
